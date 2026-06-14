@@ -1,5 +1,5 @@
 import { redirect, type ActionFunctionArgs } from "react-router-dom";
-import { addProduct, updateProduct } from "../services/ProductService";
+import { updateProduct } from "../services/ProductService";
 
 export async function action({ request, params }: ActionFunctionArgs) {
   const data = Object.fromEntries(await request.formData());
